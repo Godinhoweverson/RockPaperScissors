@@ -1,0 +1,105 @@
+*{
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+#container{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  width: 50%;
+  height: 50%;
+  border-radius: 8px;
+  background-color: #598ae3;
+  padding: 2rem;
+}
+
+#winner{
+  color: #000;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+#playAgain{
+  background-color: #CFE359;
+  color: #E36D59;
+  font-weight: 700;
+  font-size: 1rem;
+  width: 100px;
+  height: 100px;
+  border: 2px solid #E36D59;
+  border-radius: 50%;
+  cursor: pointer;
+  display:none;
+  justify-content: center;
+  align-items: center;
+}
+
+#game{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.player1{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  width: 40%;
+}
+
+#computer-container{
+  width: 35%;
+  margin-bottom: 2.2rem;
+}
+
+#result{
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  color: #000;
+  font-weight: 600;
+}
+
+.btns{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+
+}
+
+.btns button{
+  background-color: #CFE359;
+  border-radius: 999px;
+  color: #E36D59;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.5rem;
+  width:90px;
+  border: 1px solid #000;
+  cursor: pointer;
+}
+
+
+#points{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+}
+
+#points h2{
+  font-size: 3rem;
+  color: #000;
+}
